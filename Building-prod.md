@@ -1,17 +1,23 @@
 ## building FE
-```cd /home
+```
+cd /home
 cd /reactPersonalPage
 git pull
 jspm i; npm i;
-gulp buildProd```
+gulp buildProd
+```
 
 ## building BE
-```cd ../personalApi
+```
+cd ../personalApi
 git pull
-npm i```
+npm i
+```
 
 
 ## restarting server
-```ps aux | grep node
+```
+ps aux | grep node
 kill < PID >
-forever start --spinSleepTime=10000 index.js ```
+forever start --spinSleepTime=10000 index.js 
+```
