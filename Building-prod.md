@@ -19,5 +19,9 @@ npm i
 ```
 ps aux | grep node
 kill < PID >
+
+OR 
+
+forever stopall
 forever start --spinSleepTime=10000 index.js 
 ```
